@@ -5,9 +5,10 @@
 [![Coverage Status](https://coveralls.io/repos/github/JackZhao516/smrti_quant_alerts/badge.svg?branch=main)](https://coveralls.io/github/JackZhao516/smrti_quant_alerts?branch=main)
 ![smrti_quant_alert Python Versions](https://img.shields.io/pypi/pyversions/python-bitget?logo=pypi)
 
-This repo includes several real-time alerts for crypto/stock trading, built with 
+This repo includes several real-time alerts for crypto/stock trading, built with [Equibles](https://equibles.com): stock market data API,
 [CoinGecko](https://www.coingecko.com/), [Binance](https://www.binance.com/en), 
 [EODHD](https://eodhd.com/), and [Financial Modeling Prep](https://site.financialmodelingprep.com/) APIs. 
+
 Alerts are sent to [Telegram](https://telegram.org/) groups/channels.
 
 ## Template setup
